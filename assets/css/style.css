@@ -7,4 +7,84 @@ html {
 }
 body {
   font-size: 1.6rem;
+  font-family: "Poppins", sans-serif;
+}
+/* =====================áp dụng chung cho cả web==================================*/
+a {
+  text-decoration: none; /* bỏ gạch chân của thẻ a*/
+}
+.main-container {
+  width: 1170px;
+  max-width: calc(100% - 48px); /* giới hạn chiều rộng tối đa ko bị sát lề */
+  margin-left: auto;
+  margin-right: auto;
+}
+/* nut nhấn */
+.btn {
+  display: inline-block; /*thay đổi chiều rộng và chiều cao thêm padding*/
+  padding: 0 16px; /* trên dưới 0 trái phải 16px */
+  min-width: 118px; /* chiều rộng tối thiểu 118px */
+  line-height: 50px; /* chiều cao tối thiểu 50px */
+  border-radius: 24.5px;
+  background-color: #000;
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 600;
+  text-align: center;
+}
+/*=======================header=======================*/
+.header {
+  background-color: #57d1e7;
+}
+.header.fixed {
+  position: sticky; /*Header bám theo khi cuộn, nhưng bị đẩy lên trên 28px.*/
+  top: -28px;
+}
+.logo {
+  height: 85px; /* tăng chiều cao ảnh */
+  width: auto; /* tự động co chiều rộng để giữ tỷ lệ */
+  object-fit: contain; /* đảm bảo không méo */
+  display: block;
+}
+/* tác động thẻ body nằm trong header */
+.header .body {
+  display: flex; /* hiển thị theo hàng */
+  align-items: center; /* canh giữa theo chiều dọc */
+  padding: 36px 0 8px;
+}
+.nav {
+  margin-left: auto; /* đẩy nav sang bên phải */
+}
+.nav ul {
+  display: flex; /* hiển thị theo hàng */
+}
+.nav a {
+  position: relative;
+  color: #5f5b53; /* màu chữ */
+  font-size: 1.6rem;
+  padding: 8px 21px; /* thêm khoảng cách cho thẻ a */
+}
+.nav li.nav-item a,
+.nav a:hover {
+  color: #000; /* đổi màu chữ khi hover */
+  text-shadow: 1px 0 0 currentColor; /* thêm hiệu ứng đổ bóng cho chữ khi hover */
+}
+/* tạo đường gạch dưới cho thẻ a */
+.nav li.nav-item a::after {
+  position: absolute;
+  left: 21px;
+  bottom: 6px; /* khoảng cách từ đáy chữ đến đường gạch dưới */
+  display: block;
+  content: ""; /* tạo nội dung rỗng */
+  width: 12px;
+  height: 2px;
+  border-radius: 1px; /* bo tròn viền 1px */
+  background: currentColor;
+}
+/* nút sign up */
+.header .btn-signup {
+  min-width: 144px; /* chiều rộng tối thiểu 144px */
+}
+.header .btn-action {
+  margin-left: 16px; /* khoảng cách bên trái 16px */
 }
